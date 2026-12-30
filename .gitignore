@@ -1,0 +1,13 @@
+node_modules/
+dist/
+build/
+.devin/
+.github/skills/
+coverage/
+playwright-report/
+test-results/
+*.log
+.env*
+.DS_Store
+Thumbs.db
+*.tmp

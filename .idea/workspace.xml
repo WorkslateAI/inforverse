@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="00c36ae2-04dd-402f-aa7c-237e6aef051c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.github/workflows/ci.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.github/workflows/delete-workflow-run.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.github/workflows/lighthouse.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.github/workflows/wipe-cache.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.prettierignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/init-options.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/integration.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/integrations/copilot.manifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/integrations/devin.manifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/integrations/speckit.manifest.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/memory/.constitution-template.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/memory/constitution.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/scripts/powershell/check-prerequisites.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/scripts/powershell/common.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/scripts/powershell/create-new-feature.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/scripts/powershell/markdown_sections.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/scripts/powershell/resolve-template.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/scripts/powershell/setup-plan.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/scripts/powershell/setup-tasks.ps1" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/templates/checklist-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/templates/constitution-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/templates/plan-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/templates/spec-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/templates/tasks-template.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/workflows/speckit/workflow.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.specify/workflows/workflow-registry.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/playwright.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/images/inforverse-erp-building-high-resolution.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/images/inforverse-homepage-reference.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/images/inforverse-logo.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/001-inforverse-website/checklists/requirements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/001-inforverse-website/contracts/ui-interactions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/001-inforverse-website/data-model.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/001-inforverse-website/lighthouse.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/001-inforverse-website/plan.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/001-inforverse-website/quickstart.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/001-inforverse-website/research.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/001-inforverse-website/spec.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/001-inforverse-website/tasks.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/001-inforverse-website/validation.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/002-inforverse-footer/checklists/requirements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/002-inforverse-footer/contracts/footer-interactions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/002-inforverse-footer/data-model.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/002-inforverse-footer/plan.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/002-inforverse-footer/quickstart.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/002-inforverse-footer/research.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/002-inforverse-footer/spec.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/002-inforverse-footer/tasks.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/003-inforverse-hero/checklists/requirements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/003-inforverse-hero/contracts/hero-interactions.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/003-inforverse-hero/data-model.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/003-inforverse-hero/inforverse-hero-banner.webp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/003-inforverse-hero/plan.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/003-inforverse-hero/quickstart.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/003-inforverse-hero/requirement.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/003-inforverse-hero/research.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/003-inforverse-hero/spec.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/specs/003-inforverse-hero/tasks.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/App.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/erp/SkylineVisual.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/footer/DottedWordmark.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/footer/FooterNavigation.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/footer/FooterSocialLinks.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/footer/ParticleTextAnimation.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/footer/footer-content.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/hero/ConnectedWorldVisual.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/layout/Footer.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/content/site.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/hooks/useActiveSection.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/hooks/useAnimationCleanup.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/hooks/useReducedMotion.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/styles/index.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/App.test.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/Footer.test.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/ParticleTextAnimation.test.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/setup.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/e2e/footer.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/e2e/hero.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/e2e/homepage.spec.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.app.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.node.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vite.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/vitest.config.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_D:/git-repo/inforverse" value="3OAvvrXxtEFIPIlNSdmKy5pKp9M" />
+    </persistenceIdMap>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "git-karandeep"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/WorkslateAI/inforverse.git",
+    "accountId": "25e5c5b3-f71c-40d7-8bd4-aaa77660c8a8"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0177974412403097" />
+      <entry key="MS500" value="2.1889568420071197" />
+      <entry key="S2" value="3.9264152490979263" />
+      <entry key="S5" value="4.527188847787713" />
+      <entry key="S10" value="4.755663479734555" />
+      <entry key="S30" value="4.91672127450936" />
+      <entry key="S60" value="4.95812697419342" />
+      <entry key="M2" value="4.979265489705385" />
+      <entry key="M5" value="5.029038874187469" />
+      <entry key="M10" value="5.273418115832446" />
+      <entry key="M15" value="5.9085278856936645" />
+      <entry key="M30" value="15.16686308636707" />
+      <entry key="H1" value="75.35407710839227" />
+      <entry key="H2" value="216.37050493102583" />
+      <entry key="H4" value="395.7131937604351" />
+      <entry key="D1" value="774.6131313662645" />
+      <entry key="W1" value="900.7317956472953" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="1.8439309807443762E-302" />
+      <entry key="S30" value="2.6418909927405865E-101" />
+      <entry key="S60" value="5.1406954541376424E-51" />
+      <entry key="M2" value="7.303018523161567E-26" />
+      <entry key="M5" value="1.3088295704105746E-10" />
+      <entry key="M10" value="2.576048114618556E-5" />
+      <entry key="M15" value="0.0017294352057363486" />
+      <entry key="M30" value="0.1338009490550388" />
+      <entry key="H1" value="1.2750505303595072" />
+      <entry key="H2" value="4.061417064134921" />
+      <entry key="H4" value="7.553007307583269" />
+      <entry key="D1" value="14.419576444252847" />
+      <entry key="W1" value="16.587355937356644" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0936720584596517" />
+      <entry key="MS500" value="1.7662784565103509" />
+      <entry key="S2" value="3.7924345318570243" />
+      <entry key="S5" value="4.470597242513998" />
+      <entry key="S10" value="4.72683092801457" />
+      <entry key="S30" value="4.9069874395098765" />
+      <entry key="S60" value="4.953244443817602" />
+      <entry key="M2" value="4.976819615722238" />
+      <entry key="M5" value="5.0280208626295115" />
+      <entry key="M10" value="5.2728459553540254" />
+      <entry key="M15" value="5.909778146845859" />
+      <entry key="M30" value="15.299979508232996" />
+      <entry key="H1" value="76.62734370227352" />
+      <entry key="H2" value="220.42937926631473" />
+      <entry key="H4" value="403.26393065724955" />
+      <entry key="D1" value="789.0320178063245" />
+      <entry key="W1" value="917.3190394052898" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3OAsvDDgHNFh9DjKLR4uqAI6OPb" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="fusionEnabled" value="true" />
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="fusion" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+    <option name="version" value="1" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "copilot.chat.legacySessionMetadata.migrated": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/git-repo/inforverse",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
+    "ts.external.directory.path": "C:\\Users\\skara\\AppData\\Roaming\\JetBrains\\IntelliJIdea2026.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
+    "two.files.diff.last.used.file": "D:/git-repo/inforverse/specs/002-inforverse-footer/checklists/requirements.md"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\git-repo\inforverse\public\images" />
+      <recent name="D:\git-repo\inforverse\specs\003-inforverse-hero" />
+      <recent name="D:\git-repo\inforverse\specs\002-inforverse-footer\checklist" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="00c36ae2-04dd-402f-aa7c-237e6aef051c" name="Changes" comment="" />
+      <created>1798597935805</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798597935805</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
