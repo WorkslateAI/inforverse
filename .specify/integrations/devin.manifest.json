@@ -1,7 +1,7 @@
 {
   "integration": "devin",
   "version": "1.5.1",
-  "installed_at": "2026-12-30T02:44:48.741019+00:00",
+  "installed_at": "2026-12-31T00:09:29.752946+00:00",
   "files": {
     ".devin/skills/speckit-analyze/SKILL.md": "b2e746c1148402593748e195c4a0c9ebff439fb67dd1c87d1c4b29b47485af64",
     ".devin/skills/speckit-clarify/SKILL.md": "738ff547bae162ed9a066ed8e2001e45f003f5352ba434a1352c3c8223df5004",

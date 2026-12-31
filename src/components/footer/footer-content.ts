@@ -34,8 +34,8 @@ export type SocialDestination = {
 }
 
 export const footerUtilityItems: FooterNavigationItem[] = [
-  { label: 'Privacy (placeholder)', destination: 'unconfigured:privacy', group: 'legal', status: 'placeholder' },
-  { label: 'Terms (placeholder)', destination: 'unconfigured:terms', group: 'legal', status: 'placeholder' },
+  { label: 'Privacy', destination: 'legal:privacy', group: 'legal', status: 'verified' },
+  { label: 'Terms', destination: 'legal:terms', group: 'legal', status: 'verified' },
   { label: 'Back to Top', destination: '#home', group: 'return', status: 'verified' },
 ]
 

@@ -284,7 +284,44 @@ button { font: inherit; }
 .footer-navigation-list a:hover, .footer-back-to-top:hover, .footer-socials a:hover { color:var(--blue); }
 .footer-utility-links { display:flex; flex-wrap:wrap; align-items:center; gap:1rem 1.5rem; }
 .footer-legal-links { display:flex; flex-wrap:wrap; gap:.75rem 1.25rem; color:#536579; }
+.footer-legal-link {
+  padding:0; border:0; background:none; cursor:pointer; color:inherit;
+  font:inherit; letter-spacing:inherit; text-transform:inherit;
+  text-decoration:underline; text-underline-offset:.25em; transition:color .2s ease;
+}
+.footer-legal-link:hover { color:var(--blue); }
 .footer-placeholder { color:#536579; }
+.legal-dialog {
+  width:min(52rem,92vw); max-height:82vh; margin:auto; padding:0;
+  border:calc(1px * var(--site-scale)) solid rgba(6,29,56,.18); border-radius:.5rem;
+  color:var(--deep); background:#f8fafc; box-shadow:0 1.5rem 4rem rgba(6,29,56,.22);
+}
+.legal-dialog::backdrop { background:rgba(6,29,56,.55); }
+.legal-dialog-header {
+  position:sticky; top:0; display:flex; align-items:center; justify-content:space-between;
+  gap:1rem; padding:1rem 1.5rem; border-bottom:calc(1px * var(--site-scale)) solid rgba(6,29,56,.14);
+  background:#f8fafc;
+}
+.legal-dialog-header h2 { margin:0; font-size:1.15rem; }
+.legal-dialog-close {
+  display:grid; place-items:center; width:2rem; height:2rem; padding:0;
+  border:calc(1px * var(--site-scale)) solid rgba(6,29,56,.2); border-radius:50%;
+  background:none; color:inherit; cursor:pointer; transition:color .2s ease, border-color .2s ease;
+}
+.legal-dialog-close:hover { color:var(--blue); border-color:var(--blue); }
+.legal-dialog-body { padding:0 1.5rem 1.75rem; }
+.markdown-content { font-size:.92rem; line-height:1.65; }
+.markdown-content h3 { margin:1.5rem 0 .5rem; }
+.markdown-content h4, .markdown-content h5, .markdown-content h6 { margin:1.25rem 0 .5rem; }
+.markdown-content p, .markdown-content ul, .markdown-content ol { margin:.5rem 0; }
+.markdown-content ul, .markdown-content ol { padding-left:1.5rem; }
+.markdown-content li { margin:.25rem 0; }
+.markdown-content blockquote {
+  margin:.75rem 0; padding:.5rem 1rem; border-left:3px solid var(--blue);
+  color:#536579; background:rgba(5,111,159,.06);
+}
+.markdown-content hr { margin:1.5rem 0; border:0; border-top:calc(1px * var(--site-scale)) solid rgba(6,29,56,.14); }
+.markdown-content a { color:var(--blue); text-underline-offset:.2em; }
 .footer-back-to-top { white-space:nowrap; }
 .footer-socials { display:flex; flex-direction:column; gap:.75rem; align-items:flex-end; }
 .footer-socials-label { color:#536579; }

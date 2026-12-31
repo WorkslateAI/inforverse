@@ -1,4 +1,5 @@
-import { render, screen } from '@testing-library/react'
+import { render, screen, within } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import { describe, expect, it, vi } from 'vitest'
 import Footer from '../components/layout/Footer'
 
@@ -13,14 +14,24 @@ describe('footer', () => {
     expect(screen.getByText('© 2026 INFORVERSE')).toBeInTheDocument()
   })
 
-  it('identifies unverified legal and social destinations without rendering dead links', () => {
+  it('renders legal documents in a dialog and keeps unverified socials as placeholders', async () => {
+    const user = userEvent.setup()
     render(<Footer />)
 
-    expect(screen.getByText('Privacy (placeholder)')).toBeInTheDocument()
-    expect(screen.getByText('Terms (placeholder)')).toBeInTheDocument()
+    await user.click(screen.getByRole('button', { name: 'Privacy' }))
+    const dialog = screen.getByRole('dialog', { name: 'Privacy Policy' })
+    expect(dialog).toBeInTheDocument()
+    expect(within(dialog).getAllByText(/INFORVERSE CONSULTING INC\./).length).toBeGreaterThan(0)
+    await user.click(within(dialog).getByRole('button', { name: 'Close Privacy Policy' }))
+    expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
+
+    await user.click(screen.getByRole('button', { name: 'Terms' }))
+    expect(screen.getByRole('dialog', { name: 'Terms of Use' })).toBeInTheDocument()
+    await user.keyboard('{Escape}')
+
     expect(screen.getByText('LinkedIn (placeholder)')).toBeInTheDocument()
     expect(screen.getByText('YouTube (placeholder)')).toBeInTheDocument()
-    expect(screen.queryByRole('link', { name: /Privacy|Terms|LinkedIn|YouTube/ })).not.toBeInTheDocument()
+    expect(screen.queryByRole('link', { name: /LinkedIn|YouTube/ })).not.toBeInTheDocument()
   })
 
   it('shows the complete static wordmark immediately when reduced motion is preferred', () => {

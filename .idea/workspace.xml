@@ -1,7 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="00c36ae2-04dd-402f-aa7c-237e6aef051c" name="Changes" comment="PNR-0001 Initial code-commit" />
+    <list default="true" id="00c36ae2-04dd-402f-aa7c-237e6aef051c" name="Changes" comment="PNR-0001 Initial code-commit">
+      <change afterPath="$PROJECT_DIR$/src/components/footer/LegalDialog.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/components/footer/MarkdownContent.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/content/legal.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/content/privacy.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/content/terms.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/vite-env.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.specify/init-options.json" beforeDir="false" afterPath="$PROJECT_DIR$/.specify/init-options.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.specify/integrations/devin.manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/.specify/integrations/devin.manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/images/inforverse-erp-building-high-resolution.webp" beforeDir="false" afterPath="$PROJECT_DIR$/public/images/inforverse-erp-building-high-resolution.webp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/footer/FooterNavigation.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/footer/FooterNavigation.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/footer/footer-content.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/footer/footer-content.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/styles/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/src/styles/index.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/Footer.test.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/Footer.test.tsx" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -15,75 +33,75 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "git-karandeep"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;git-karandeep&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/WorkslateAI/inforverse.git",
-    "accountId": "25e5c5b3-f71c-40d7-8bd4-aaa77660c8a8"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/WorkslateAI/inforverse.git&quot;,
+    &quot;accountId&quot;: &quot;25e5c5b3-f71c-40d7-8bd4-aaa77660c8a8&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000161851616955" />
-      <entry key="MS500" value="1.1906283921026812" />
-      <entry key="S2" value="2.4720304802108384" />
-      <entry key="S5" value="3.7382492396873346" />
-      <entry key="S10" value="4.607306693379558" />
-      <entry key="S30" value="5.456870182141731" />
-      <entry key="S60" value="5.716879308232937" />
-      <entry key="M2" value="5.860187327006325" />
-      <entry key="M5" value="6.253750509416661" />
-      <entry key="M10" value="7.284782777600236" />
-      <entry key="M15" value="8.320234122477657" />
-      <entry key="M30" value="15.534650828514106" />
-      <entry key="H1" value="65.77222024917938" />
-      <entry key="H2" value="198.71108875873645" />
-      <entry key="H4" value="379.4532092905307" />
-      <entry key="D1" value="773.1746695140399" />
-      <entry key="W1" value="905.4910342009684" />
+      <entry key="MS100" value="1.0187988229451537" />
+      <entry key="MS500" value="1.942078101196366" />
+      <entry key="S2" value="3.2177754281966955" />
+      <entry key="S5" value="3.6556033058478237" />
+      <entry key="S10" value="3.8220290287566066" />
+      <entry key="S30" value="3.963720611738829" />
+      <entry key="S60" value="6.179755472376124" />
+      <entry key="M2" value="25.93285281842324" />
+      <entry key="M5" value="96.31386760252613" />
+      <entry key="M10" value="160.84625883832638" />
+      <entry key="M15" value="194.01889068613684" />
+      <entry key="M30" value="240.6024534680566" />
+      <entry key="H1" value="307.4483471328819" />
+      <entry key="H2" value="445.93320842401835" />
+      <entry key="H4" value="634.0178823998128" />
+      <entry key="D1" value="1046.9251354736537" />
+      <entry key="W1" value="1186.135495743241" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="2.2559077593280674E-113" />
-      <entry key="S60" value="4.750344409712111E-57" />
-      <entry key="M2" value="7.020273195628982E-29" />
-      <entry key="M5" value="8.128749547586042E-12" />
-      <entry key="M10" value="6.419841303436343E-6" />
-      <entry key="M15" value="6.848852981751375E-4" />
-      <entry key="M30" value="0.08420075156502096" />
-      <entry key="H1" value="1.0114764677822312" />
-      <entry key="H2" value="3.6173604227899787" />
-      <entry key="H4" value="7.128152815052749" />
-      <entry key="D1" value="14.281111827189644" />
-      <entry key="W1" value="16.56450733179329" />
+      <entry key="S2" value="3.214744824192206E-171" />
+      <entry key="S5" value="6.351241143378525E-69" />
+      <entry key="S10" value="7.969467449822822E-35" />
+      <entry key="S30" value="4.303380692706243E-12" />
+      <entry key="S60" value="2.0744591325707602E-6" />
+      <entry key="M2" value="0.001440298279027913" />
+      <entry key="M5" value="0.0730097693960834" />
+      <entry key="M10" value="0.2702049214578795" />
+      <entry key="M15" value="0.4182373361302026" />
+      <entry key="M30" value="0.7007871475148879" />
+      <entry key="H1" value="1.6162724374098534" />
+      <entry key="H2" value="4.138231813802104" />
+      <entry key="H4" value="7.694656706276895" />
+      <entry key="D1" value="15.142113769050066" />
+      <entry key="W1" value="17.541592706670155" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.6155863242127193" />
-      <entry key="MS500" value="1.0896704155742534" />
-      <entry key="S2" value="2.4233183901596096" />
-      <entry key="S5" value="3.7083399941770043" />
-      <entry key="S10" value="4.588857251396286" />
-      <entry key="S30" value="5.449603828251604" />
-      <entry key="S60" value="5.713077035543399" />
-      <entry key="M2" value="5.858238943056102" />
-      <entry key="M5" value="6.252897738897865" />
-      <entry key="M10" value="7.284243529623944" />
-      <entry key="M15" value="8.320464386612041" />
-      <entry key="M30" value="15.61828816669955" />
-      <entry key="H1" value="66.78221517609124" />
-      <entry key="H2" value="202.3261512628958" />
-      <entry key="H4" value="386.5792028014313" />
-      <entry key="D1" value="787.455095195149" />
-      <entry key="W1" value="922.055429112529" />
+      <entry key="MS100" value="0.08563769738999115" />
+      <entry key="MS500" value="1.3853519934164475" />
+      <entry key="S2" value="2.988793795509187" />
+      <entry key="S5" value="3.551684730900001" />
+      <entry key="S10" value="3.7677158302583473" />
+      <entry key="S30" value="3.9450555104719967" />
+      <entry key="S60" value="6.170064894155299" />
+      <entry key="M2" value="25.92807145272202" />
+      <entry key="M5" value="96.3817023160379" />
+      <entry key="M10" value="161.11188505840906" />
+      <entry key="M15" value="194.43318642129202" />
+      <entry key="M30" value="241.30042415211247" />
+      <entry key="H1" value="309.06201236834477" />
+      <entry key="H2" value="450.0686171777529" />
+      <entry key="H4" value="641.7100982842155" />
+      <entry key="D1" value="1062.0665010604769" />
+      <entry key="W1" value="1203.6769663681366" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -119,20 +137,29 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "copilot.chat.legacySessionMetadata.migrated": "true",
     "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/git-repo/inforverse",
+    "last_opened_file_path": "D:/git-repo/inforverse/specs",
+    "node.js.detected.package.eslint": "true",
     "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "ts.external.directory.path": "C:\\Users\\skara\\AppData\\Roaming\\JetBrains\\IntelliJIdea2026.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
+    "settings.editor.selected.configurable": "preferences.updates",
+    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.2.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
     "two.files.diff.last.used.file": "D:/git-repo/inforverse/specs/002-inforverse-footer/checklists/requirements.md"
   }
 }]]></component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\git-repo\inforverse\specs" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="D:\git-repo\inforverse\public\images" />
       <recent name="D:\git-repo\inforverse\specs\003-inforverse-hero" />
@@ -142,8 +169,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-IU-263.7307.353" />
+        <option value="bundled-jdk-30f59d01ecdd-c43a25bc677f-intellij.indexing.shared.core-IU-263.9005.84" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.9005.84" />
       </set>
     </attachedChunks>
   </component>
